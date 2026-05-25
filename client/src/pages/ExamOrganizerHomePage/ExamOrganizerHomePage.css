@@ -1,0 +1,86 @@
+@import '../ReceptionistHomePage/ReceptionistHomePage.css';
+
+.organizer-bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(320px, 0.9fr);
+  gap: 16px;
+}
+
+.room-status-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.room-status-head {
+  align-items: flex-start;
+}
+
+.room-status-subtitle {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #99a1af;
+}
+
+.room-status-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 12px 12px;
+}
+
+.room-status-item {
+  min-height: 68px;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.room-status-item strong {
+  font-size: 18px;
+  color: #35518a;
+}
+
+.room-status-item span,
+.room-status-item small {
+  font-size: 11px;
+  color: #96a0b5;
+}
+
+.room-status-item p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.room-green {
+  background: #d8f2e5;
+}
+
+.room-green p {
+  color: #2f8a58;
+}
+
+.room-blue {
+  background: #dfe9fb;
+}
+
+.room-blue p {
+  color: #4e6fb7;
+}
+
+.room-rose {
+  background: #fee1dc;
+}
+
+.room-rose p {
+  color: #d55b4d;
+}
+
+@media (max-width: 1280px) {
+  .organizer-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}

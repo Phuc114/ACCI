@@ -1,0 +1,158 @@
+.dashboard-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 208px;
+  height: 100vh;
+  background: #1f376d;
+  color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow-y: auto;
+}
+
+.brand-bar {
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #4a73c0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: clamp(12px, 0.7vw, 14px);
+  font-weight: 700;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-copy strong {
+  font-size: clamp(12px, 0.8vw, 14px);
+  line-height: 15px;
+}
+
+.brand-copy span {
+  font-size: clamp(10px, 0.68vw, 12px);
+  line-height: 12px;
+  color: rgba(229, 231, 235, 0.55);
+}
+
+.sidebar-nav {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: auto;
+}
+
+.sidebar-button,
+.sidebar-logout {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: rgba(229, 231, 235, 0.76);
+  border-radius: 8px;
+  height: 32px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-button:hover,
+.sidebar-logout:hover,
+.sidebar-button.active {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.sidebar-button-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(12px, 0.78vw, 14px);
+  font-weight: 500;
+}
+
+.dashboard-sidebar .registration-icon,
+.dashboard-sidebar .app-icon,
+.sidebar-button-left svg,
+.sidebar-logout svg {
+  width: clamp(15px, 0.9vw, 17px);
+  height: clamp(15px, 0.9vw, 17px);
+  flex: 0 0 auto;
+}
+
+.sidebar-badge {
+  min-width: 18px;
+  height: 13px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #ff6e61;
+  color: #fff;
+  font-size: clamp(9px, 0.6vw, 10px);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-logout {
+  justify-content: flex-start;
+  gap: 10px;
+  color: rgba(229, 231, 235, 0.6);
+}
+
+.sidebar-logout .app-icon,
+.sidebar-logout svg {
+  transform: rotate(180deg);
+}
+
+.sidebar-version {
+  padding: 0 12px;
+  color: rgba(229, 231, 235, 0.3);
+  font-size: clamp(9px, 0.58vw, 10px);
+  font-family: 'Consolas', 'Courier New', monospace;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .sidebar-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar-nav {
+    grid-template-columns: 1fr;
+  }
+}

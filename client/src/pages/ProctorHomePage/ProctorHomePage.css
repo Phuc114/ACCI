@@ -1,0 +1,101 @@
+@import '../ReceptionistHomePage/ReceptionistHomePage.css';
+
+.proctor-bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(320px, 0.9fr);
+  gap: 16px;
+}
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.badge-role-primary {
+  background: #e8efff;
+  color: #5679c1;
+}
+
+.badge-role-secondary {
+  background: #f7e9f8;
+  color: #b15eb1;
+}
+
+.next-room-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.next-room-panel {
+  margin: 0 12px 10px;
+  padding: 16px 16px 18px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #4564aa 0%, #38579c 100%);
+  color: #fff;
+}
+
+.next-room-label {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+}
+
+.next-room-panel strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 24px;
+}
+
+.next-room-panel p {
+  margin: 16px 0 8px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.next-room-time {
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.next-room-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.next-room-meta {
+  border: 1px solid #e7ecf5;
+  border-radius: 8px;
+  background: #f9fbff;
+  padding: 10px 12px;
+}
+
+.next-room-meta span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9aa4b8;
+}
+
+.next-room-meta strong {
+  font-size: 14px;
+  color: #2a3f6d;
+}
+
+@media (max-width: 1280px) {
+  .proctor-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
